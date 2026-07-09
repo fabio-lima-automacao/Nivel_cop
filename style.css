@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: #00adb5;
+}
+
+.config-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.config-box input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background-color: #252525;
+    color: #fff;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.config-box button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #00adb5;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.config-box button:hover {
+    background-color: #008188;
+}
+
+.status {
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.conectado { background-color: rgba(46, 204, 113, 0.2); color: #2ecc71; }
+.desconectado { background-color: rgba(231, 76, 60, 0.2); color: #e74c3c; }
+
+.copo-container {
+    position: relative;
+    width: 140px;
+    height: 230px;
+    margin: 20px auto;
+    border: 5px solid #ffffff;
+    border-top: none;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    overflow: hidden;
+}
+
+.agua {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    background: linear-gradient(180deg, #4fc3f7, #0288d1);
+    transition: height 0.3s ease;
+}
+
+.info {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #eee;
+}
+
+.valor-raw {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 5px;
+}
+
+@media (max-width: 480px) {
+    .container { padding: 20px; }
+    h1 { font-size: 1.3rem; }
+    .copo-container { width: 110px; height: 180px; }
+}

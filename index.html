@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supervisório de Nível - ESP8266</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Monitoramento de Nível</h1>
+        
+        <div class="config-box">
+            <input type="text" id="espIP" placeholder="Ex: 192.168.1.50" value="192.168.4.1">
+            <button onclick="conectarESP()">Conectar</button>
+        </div>
+        
+        <div id="status" class="status desconectado">Aguardando Conexão...</div>
+
+        <div class="copo-container">
+            <div class="agua" id="alturaAgua"></div>
+        </div>
+        
+        <div class="info"><span id="percentual">0</span>%</div>
+        <div class="valor-raw">Leitura ADC: <span id="adc">0</span></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
